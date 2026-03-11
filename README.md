@@ -1,5 +1,3 @@
-# Cooperateur1
-HEIG_Projet_Crunch
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { motion } from "framer-motion";
 import { Card, CardContent } from "@/components/ui/card";
